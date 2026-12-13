@@ -17,8 +17,16 @@ Open **http://localhost:3000** in your browser. Click any river (or search in En
 
 To run new **Comparison Years** queries live against Google Earth Engine when clicking **Run**, set `GEE_SERVICE_ACCOUNT_JSON` (single-line service account JSON) or `GEE_KEY_FILE` (path to the JSON key file) before starting the server:
 
+MacOS/Linux:
+
 ```bash
 export GEE_SERVICE_ACCOUNT_JSON='{"type":"service_account",...}'
+npm start
+```
+Windows:
+
+```bash
+$env:GEE_SERVICE_ACCOUNT_JSON = '<paste-single-line-json-here>'
 npm start
 ```
 
