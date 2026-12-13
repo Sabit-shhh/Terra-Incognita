@@ -4,7 +4,7 @@ An interactive map of 15 major rivers of Bangladesh combining OpenStreetMap rive
 
 ## Quick Start (for Hackathon Organizers & Reviewers)
 
-Pre-recorded dry-season satellite metrics (`river_metrics.json` and `river_cache.json`) are included in the repository so the app runs out of the box with **no API keys required**:
+Pre-recorded dry-season satellite metrics (`river_metrics.json` and `river_cache.json`) are included in the repository so the app runs out of the box with **no API keys required. However, a GEE_SERVICE_ACCOUNT_JSON is required, which is provided in the unlisted YouTube video in the form.**:
 
 ```bash
 npm install
